@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "houghPrimitives"]
+	path = houghPrimitives
+	url = https://github.com/bi0m3trics/houghPrimitives
+	registered = false
 [submodule "spanner"]
 	path = spanner
 	url = https://github.com/bi0m3trics/spanner
